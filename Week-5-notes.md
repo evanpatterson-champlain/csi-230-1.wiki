@@ -1,1 +1,1 @@
-We created a git repo and uploaded it to [hello.sh](https://github.com/evanpatterson-champlain/csi-230-1) to it
+We created a git repo and uploaded it to [hello.sh](https://github.com/evanpatterson-champlain/csi-230-1/blob/main/hello.sh) to it
